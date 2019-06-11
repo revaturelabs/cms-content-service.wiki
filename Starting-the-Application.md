@@ -9,4 +9,3 @@ The CMSforce YML contains out-dated RDS information. The RDS will be deleted aft
 Another thing to change would be the location of the logging file. The logging file is currently set to be placed somewhere specific to the EC2 the application is hosted on. This will need to be changed in order to get any logging for your use. 
 Also, make sure to change the location of the logging in the logging utility file inside of the application.
 
-Currently, Spring Data handles SQL Exceptions for us so the exception logging aspect isn't much use. You can also improve upon the Content creation logging aspect. 
